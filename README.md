@@ -1,4 +1,6 @@
 # Throw-Knife-Battle
+
+▶️ **[Play the WebGL demo](https://ahsan-rana007.github.io/Throw-Knife-Battle/)**
 3D one-tap knife throwing game built in Unity (C#) for Android. Features rotating targets, collision-based hit and fail logic, fruit slicing, key rewards and level progression. Built on an older Unity version, so newer versions may show dependency resolution errors until it is updated.
 Knife Throw: technical overview
 
